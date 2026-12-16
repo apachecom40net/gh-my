@@ -1,0 +1,8 @@
+<header class="site-header">
+  <h1 class="site-title"><a href="{{ '/' | relative_url }}" class="site-title-link">{{ site.title }}</a></h1>
+  <nav class="site-nav">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
+    <a href="{{ '/public.html' | relative_url }}"{% if page.url == '/public.html' %} class="active"{% endif %}>Public Repos</a>
+    <a href="{{ '/private.html' | relative_url }}"{% if page.url == '/private.html' %} class="active"{% endif %}>Private Repos</a>
+  </nav>
+</header>

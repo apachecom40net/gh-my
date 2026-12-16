@@ -1,0 +1,11 @@
+title: My GitHub Pages
+description: Home, public repos and private repos for apachecom40net
+github_user: apachecom40net
+url: "https://apachecom40net.github.io"
+baseurl: "/gh-my"
+footer_text: "apachecom40net"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
