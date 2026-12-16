@@ -48,6 +48,10 @@
           a.rel = 'noopener';
           a.textContent = repo.name;
           li.appendChild(a);
+          const created = document.createElement('p');
+          created.className = 'repo-date';
+          created.textContent = `Created: ${new Date(repo.created_at).toLocaleDateString('en-CA')}`;
+          li.appendChild(created);
           if (repo.description) {
             const d = document.createElement('p');
             d.className = 'repo-desc';

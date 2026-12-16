@@ -76,6 +76,12 @@ body {
   font-size: 0.9rem;
 }
 
+.repo-date {
+  margin: 0.25rem 0 0;
+  color: #57606a;
+  font-size: 0.8rem;
+}
+
 .site-footer {
   text-align: center;
   color: #57606a;
